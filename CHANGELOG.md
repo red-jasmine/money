@@ -74,7 +74,7 @@ All notable changes to `red-jasmine/money` will be documented in this file.
 - PHP 版本要求：^8.2
 - Laravel 版本支持：^11.0|^12.0
 - 依赖：`moneyphp/money` ^4.6
-- 依赖：`spatie/laravel-data` ^4.0|^5.0
+- 依赖：`spatie/laravel-data` ^4.0
 
 ### Documentation
 
